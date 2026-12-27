@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Wilfred Unisex Hair Salon</title><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0d0b08">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root{--gold:#c8871c;--lite:#f0c35a;--ink:#0d0b08;--paper:#fbf8f2;--line:#e8dfcc}
+*{box-sizing:border-box;margin:0}body{font:15px/1.4 system-ui,sans-serif;background:var(--paper);color:var(--ink);padding-bottom:env(safe-area-inset-bottom)}
+header{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--ink);color:#fff;padding:calc(10px + env(safe-area-inset-top)) 14px 10px;border-bottom:3px solid var(--gold)}header img{width:46px;height:46px;border-radius:50%}header div{flex:1;min-width:130px}header b{color:var(--lite);letter-spacing:.14em}small{display:block;opacity:.7}
+button,input,select,textarea,a.b{font:inherit;min-height:40px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);padding:7px 12px;cursor:pointer;text-decoration:none}button:active{transform:scale(.96)}
+.go{background:linear-gradient(135deg,var(--lite),var(--gold));border:0;font-weight:800}
+main{display:grid;gap:14px;padding:14px;max-width:1200px;margin:auto}@media(min-width:860px){main{grid-template-columns:1fr 380px;align-items:start}#hud{position:sticky;top:84px;max-height:calc(100vh - 100px);overflow:auto}}
+section,#hud{background:#fff;border:1px solid var(--line);border-radius:20px;padding:14px;min-width:0;animation:up .35s backwards}@keyframes up{from{opacity:0;transform:translateY(12px)}}#hud{background:var(--ink);color:#fff}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px}.stats div{background:var(--ink);color:#fff;border-radius:16px;padding:10px}.stats b{display:block;font-size:26px;color:var(--lite)}
+.card{border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:14px;padding:11px;margin-top:9px}.card.cancelled{opacity:.5}.card.done{border-left-color:#2f8a57}
+.acts,.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.pill{border-radius:30px;min-height:34px;padding:4px 12px;font-size:13px}.pill[aria-pressed=true]{background:var(--ink);color:var(--lite);border-color:var(--gold)}.tag{background:#f8eeda;border-radius:30px;padding:2px 10px;font-size:12px}
+.hr{display:flex;gap:8px;border-top:1px solid #ffffff1c;min-height:40px;padding:4px 0}.hr>span{width:62px;flex:none;color:var(--lite);font-size:12px}.hr>div{flex:1;display:grid;gap:4px}.slot{background:#ffffff14;border:0;color:#fff;text-align:left;min-height:32px}.free{background:none;border:1px dashed #ffffff30;color:#ffffff70;min-height:30px;text-align:left}
+dialog{margin:auto;border:0;border-radius:20px;width:min(520px,95vw);max-height:92vh;padding:18px;border-top:5px solid var(--gold)}dialog::backdrop{background:#000b}label{display:block;margin:9px 0;font-size:13px}label>:is(input,select,textarea){display:block;width:100%;font-size:16px;margin-top:3px}
+.photos{display:flex;gap:6px;flex-wrap:wrap}.photos img{width:92px;height:92px;object-fit:cover;border-radius:12px;cursor:pointer}footer{text-align:center;padding:16px;font-size:13px;color:#6b624f}
+/* Button colours */
+button[data-a=hide]{display:inline-flex;align-items:center;gap:7px;background:#3d3a30;border-color:#8a7340;color:#fdf3dc}button[data-a=hide][aria-pressed=true]{background:#1f8a5b;border-color:#5fd39c;color:#fff}button[data-a=hide] svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+button[data-a=done]{background:#2f8a57;border-color:#2f8a57;color:#fff;font-weight:800}
+button[data-a=paid]{background:#dff3f0;border-color:#8fccc3;color:#0f5f57}button[data-a=paid].on{background:#1e7a45;border-color:#1e7a45;color:#fff;font-weight:800}
+button[data-a=edit]:not(.slot){background:#fbefd2;border-color:#c8871c;color:#6d4706}
+button[data-a=cancel]{background:#ffeccf;border-color:#f0a63c;color:#8a4700}
+button[data-a=del],button[data-a=forget]{background:#fde8ea;border-color:#eaa4ac;color:#a3162a}button[data-a=del]:hover,button[data-a=forget]:hover,button[data-a=del]:active,button[data-a=forget]:active{background:#c4162e;border-color:#c4162e;color:#fff}
+button[data-a=reopen]{background:#e3eafd;border-color:#8fa8ee;color:#1d3fa6}
+a.b[href^="tel:"]{background:#e0f2fe;border-color:#7cc4ee;color:#075985}
+a.b[href^="https://wa.me"]{background:#25d366;border-color:#25d366;color:#06351a;font-weight:700}
+button[data-a=profile]{background:#ebe7e2;border-color:#bfb6ab;color:#3b342c}
+button[data-a=backup]{background:#e9e8fd;border-color:#a9a5ec;color:#37309a}
+button[data-a=restore]{background:#fdf0d0;border-color:#e6c063;color:#7a5200}
+button[data-a=pin]{background:#141210;border-color:#c8871c;color:#f0c35a}
+a.b{display:inline-flex;align-items:center}
+.hero{height:min(46vh,360px);border-radius:16px;background:linear-gradient(140deg,#0d0b08,#4a3310);display:grid;place-items:center;overflow:hidden;margin-bottom:10px}.hero img{width:100%;height:100%;object-fit:contain}.hero span{font-size:96px;font-weight:800;color:var(--lite)}dialog p{margin:9px 0}
+#lock{position:fixed;inset:0;z-index:50;background:var(--ink);color:#fff;display:grid;place-items:center;text-align:center}#lock form{display:grid;gap:14px;justify-items:center;padding:24px}#lock img{width:120px;height:120px;border-radius:50%}#lock input{font-size:26px;text-align:center;letter-spacing:.4em;width:230px}
+button[data-a=editProfile]{background:linear-gradient(135deg,var(--lite),var(--gold))}button[data-a=lockNow]{background:#141210;border-color:#c8871c;color:#f0c35a}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head><body><header id="h"></header><main><div id="left"></div><aside id="hud"></aside></main><footer>Wilfred Unisex Hair Salon · Owner: Yasindra Nayanajith<br>No. 192 Central Junction, Katukurunda, Nagoda, Kalutara South 12000<br><a href="mailto:yasindra0329@gmail.com">yasindra0329@gmail.com</a> · <a href="https://wa.me/94777931250">+94 77 793 1250</a> <br>Developed By : <a href="https://devindu22.github.io/">DM</a><br></footer><dialog id="d"></dialog><script src="app.js"></script></body></html>
